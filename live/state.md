@@ -34,6 +34,7 @@
 - pipeline-recap : `trig_0141b75xdCiGZEHScN6AJK3p` — lun 08h35
 - veille-contenu : `trig_0158Yy3ucX77zjn4YSwA8Z7V` — mer 10h05
 - bilan-semaine : `trig_01V9KaPpJf83eQPzXYtRiTte` — ven 17h00
+- suivi-taches : `trig_01LZdZ6URPodnUaHEf4VjF1U` — lun–ven 08h10 Casablanca (créé 2026-11-28, sans connecteur → CRM non lu tant que Zapier pas attaché)
 
 ## Blocked On — À faire avant le premier run lead gen
 
