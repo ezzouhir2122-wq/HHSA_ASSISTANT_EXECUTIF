@@ -87,6 +87,7 @@ Tous utilisés manuellement sauf Zapier.
 | `devis-et-factures` | "génère un devis pour [client]" / "crée une facture pour [client]" / "marque la facture [N°] comme payée" | Template → MD → PDF brandé → copie dans clients/ |
 | `onboarding-client` | "onboarde [client]" / "deal signé avec [client]" / "démarre l'onboarding pour [client]" | Crée dossier client + contrat + CRM Won via Zapier + brouillon email bienvenue |
 | `faq-clients` | "comment répondre à [question]" / "que dire si un client demande [sujet]" | Réponse calibrée depuis knowledge base — adapte au canal (email/chat/appel) |
+| `suivi-taches` *(agent)* | "point tâches" / "suivi tâches" / routine lun–ven 08h10 | Sous-agent lecture seule → to-do 🔴🟡🟢 + leads à relancer (Zapier) + demandes répétitives → rapport live/reviews/taches-*.md. Agent `.claude/agents/sous-agent-taches.md` |
 
 ---
 

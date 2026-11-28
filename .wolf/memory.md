@@ -54,3 +54,12 @@
 
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
+
+## Session: 2026-11-28 22:36
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 22:39 | Created blueprints/suivi-taches.md | — | ~1031 |
+| 22:39 | Created .claude/agents/sous-agent-taches.md | — | ~595 |
+| 22:39 | Created routines/suivi-taches.md | — | ~263 |
+| 22:40 | Création agent suivi-taches (blueprint + sous-agent + routine) + CLAUDE.md | blueprints/suivi-taches.md, .claude/agents/sous-agent-taches.md, routines/suivi-taches.md, CLAUDE.md | ok | ~4000 |

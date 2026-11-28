@@ -6,6 +6,8 @@
 
 ## User Preferences
 
+- [2026-11-28] Agents d'automatisation : préférer « sous-agent + routine cloud » et le mode « il propose, je valide » (lecture seule, aucune action externe sans accord).
+
 <!-- How the user likes things done. Code style, tools, patterns, communication. -->
 
 ## Key Learnings
@@ -23,5 +25,7 @@
 <!-- Format: [YYYY-MM-DD] Description of what went wrong and what to do instead. -->
 
 ## Decision Log
+
+- [2026-11-28] Agent suivi-taches : sous-agent lecture seule + routine lun–ven 08h10 Casablanca. CRM sauté le lundi pour éviter doublon avec pipeline-recap (08h35). Seuils dans blueprints/suivi-taches.md (7 j stagnation / 7 j sans contact / ≥2 répétitions).
 
 <!-- Significant technical decisions with rationale. Why X was chosen over Y. -->
