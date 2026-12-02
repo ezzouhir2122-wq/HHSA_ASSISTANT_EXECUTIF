@@ -1,33 +1,16 @@
 {
-  "session_id": "session-2026-11-28-2236",
-  "started": "2026-11-28T22:36:17.793Z",
-  "files_read": {},
-  "files_written": [
-    {
-      "file": "/home/user/HHSA_ASSISTANT_EXECUTIF/blueprints/suivi-taches.md",
-      "action": "create",
-      "tokens": 1105,
-      "at": "2026-11-28T22:39:43.255Z"
-    },
-    {
-      "file": "/home/user/HHSA_ASSISTANT_EXECUTIF/.claude/agents/sous-agent-taches.md",
-      "action": "create",
-      "tokens": 637,
-      "at": "2026-11-28T22:39:56.583Z"
-    },
-    {
-      "file": "/home/user/HHSA_ASSISTANT_EXECUTIF/routines/suivi-taches.md",
-      "action": "create",
-      "tokens": 282,
-      "at": "2026-11-28T22:39:56.705Z"
+  "session_id": "session-2026-12-02-1634",
+  "started": "2026-12-02T16:34:04.606Z",
+  "files_read": {
+    "/home/user/HHSA_ASSISTANT_EXECUTIF/blueprints/suivi-taches.md": {
+      "count": 1,
+      "tokens": 1050,
+      "first_read": "2026-12-02T16:34:15.702Z"
     }
-  ],
-  "edit_counts": {
-    "blueprints/suivi-taches.md": 1,
-    ".claude/agents/sous-agent-taches.md": 1,
-    "routines/suivi-taches.md": 1
   },
-  "anatomy_hits": 0,
+  "files_written": [],
+  "edit_counts": {},
+  "anatomy_hits": 1,
   "anatomy_misses": 0,
   "repeated_reads_warned": 0,
   "cerebrum_warnings": 0,

@@ -63,3 +63,10 @@
 | 22:39 | Created .claude/agents/sous-agent-taches.md | — | ~595 |
 | 22:39 | Created routines/suivi-taches.md | — | ~263 |
 | 22:40 | Création agent suivi-taches (blueprint + sous-agent + routine) + CLAUDE.md | blueprints/suivi-taches.md, .claude/agents/sous-agent-taches.md, routines/suivi-taches.md, CLAUDE.md | ok | ~4000 |
+| 22:40 | Session end: 3 writes across 2 files (suivi-taches.md, sous-agent-taches.md) | 0 reads | ~2024 tok |
+
+## Session: 2026-12-02 16:34
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 16:34 | Premier run sous-agent-taches | live/reviews/taches-20261202.md | ok — CRM non lu (Zapier absent) | ~42000 |
