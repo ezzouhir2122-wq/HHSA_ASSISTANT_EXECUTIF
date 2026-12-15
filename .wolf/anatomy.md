@@ -1,29 +1,13 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-06-27T17:54:43.028Z
-> Files: 479 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-15T10:06:34.814Z
+> Files: 501 tracked | Anatomy hits: 0 | Misses: 0
 
-## agent-ui/
+## ../../../tmp/claude-0/s/273651229130/scratchpad/formation/
 
-- `package.json` — Next.js 15 + Tailwind 3 + Recharts + Framer Motion (~66 tok)
-- `app/globals.css` — Design tokens, glass/grid/terminal CSS, custom keyframes (~150 tok)
-- `app/layout.tsx` — Root layout: Syne + Outfit + JetBrains Mono fonts (~60 tok)
-- `app/page.tsx` — Main dashboard: orchestrates all 12 components (~80 tok)
-- `lib/types.ts` — Shared TypeScript types (AgentStatus, LogEntry, Tool, etc.) (~60 tok)
-- `lib/utils.ts` — cn(), formatNumber(), formatCurrency() helpers (~40 tok)
-- `components/Sidebar.tsx` — Collapsible sidebar + 6-agent selector dropdown + nav (~180 tok)
-- `components/Header.tsx` — Sticky header + CPU/MEM/API metrics + notifications (~120 tok)
-- `components/StatsCards.tsx` — 6 animated stat cards with sparklines + animated counters (~200 tok)
-- `components/MissionCard.tsx` — Live mission with animated progress bar + task list (~130 tok)
-- `components/QuickActions.tsx` — 6 agent control buttons + confirm dialogs + toasts (~160 tok)
-- `components/LiveLogs.tsx` — Auto-scrolling terminal with real-time simulated logs (~150 tok)
-- `components/WorkflowView.tsx` — Animated 7-step pipeline diagram with step cycling (~130 tok)
-- `components/MemoryPanel.tsx` — Tabbed memory viewer: short/long/context/goals/priorities (~140 tok)
-- `components/ToolsGrid.tsx` — Filterable grid of 10 tools (Google/AI/Automation) + status (~160 tok)
-- `components/PerformanceCharts.tsx` — 6 recharts (Area/Line/Bar) analytics charts (~200 tok)
-- `components/HistoryTable.tsx` — Sortable/paginated history table with expandable rows (~180 tok)
-- `components/SettingsPanel.tsx` — Tabbed settings: agent/perf/budget with sliders + toggles (~160 tok)
-- `components/Footer.tsx` — Minimal footer with version + model info (~20 tok)
+- `build_docx.py` — -*- coding: utf-8 -*- (~7586 tok)
+- `build_pptx.py` — -*- coding: utf-8 -*- (~6695 tok)
+- `content.py` — Contenu partagé : Formation « Travaux de fin d'année avec Claude » (CGNC, Maroc). (~11138 tok)
 
 ## ./
 
@@ -489,7 +473,26 @@
 
 ## agent-ui/
 
+- `app/globals.css` — Design tokens, glass/grid/terminal CSS, custom keyframes (~150 tok)
+- `app/layout.tsx` — Root layout: Syne + Outfit + JetBrains Mono fonts (~60 tok)
+- `app/page.tsx` — Main dashboard: orchestrates all 12 components (~80 tok)
+- `components/Footer.tsx` — Minimal footer with version + model info (~20 tok)
+- `components/Header.tsx` — Sticky header + CPU/MEM/API metrics + notifications (~120 tok)
+- `components/HistoryTable.tsx` — Sortable/paginated history table with expandable rows (~180 tok)
+- `components/LiveLogs.tsx` — Auto-scrolling terminal with real-time simulated logs (~150 tok)
+- `components/MemoryPanel.tsx` — Tabbed memory viewer: short/long/context/goals/priorities (~140 tok)
+- `components/MissionCard.tsx` — Live mission with animated progress bar + task list (~130 tok)
+- `components/PerformanceCharts.tsx` — 6 recharts (Area/Line/Bar) analytics charts (~200 tok)
+- `components/QuickActions.tsx` — 6 agent control buttons + confirm dialogs + toasts (~160 tok)
+- `components/SettingsPanel.tsx` — Tabbed settings: agent/perf/budget with sliders + toggles (~160 tok)
+- `components/Sidebar.tsx` — Collapsible sidebar + 6-agent selector dropdown + nav (~180 tok)
+- `components/StatsCards.tsx` — 6 animated stat cards with sparklines + animated counters (~200 tok)
+- `components/ToolsGrid.tsx` — Filterable grid of 10 tools (Google/AI/Automation) + status (~160 tok)
+- `components/WorkflowView.tsx` — Animated 7-step pipeline diagram with step cycling (~130 tok)
+- `lib/types.ts` — Shared TypeScript types (AgentStatus, LogEntry, Tool, etc.) (~60 tok)
+- `lib/utils.ts` — cn(), formatNumber(), formatCurrency() helpers (~40 tok)
 - `next.config.ts` — Declares nextConfig (~38 tok)
+- `package.json` — Next.js 15 + Tailwind 3 + Recharts + Framer Motion (~66 tok)
 - `package.json` — Node.js package manifest (~182 tok)
 - `postcss.config.mjs` — Declares config (~42 tok)
 - `tailwind.config.ts` — /*.{js,ts,jsx,tsx,mdx}", (~1138 tok)
@@ -755,3 +758,9 @@
 
 - `test_brand.py` — Tests: brand_has_required_keys, brand_colors_are_rgb_tuples, brand_gold_is_correct, brand_dark_is_correct + 4 more (~336 tok)
 - `test_pdf_integration.py` — Tests: generate_facture_standard, generate_facture_paid, cli_paid_flag, generate_devis_standard + 1 more (~651 tok)
+
+## live/formations/cloture-claude-2026/
+- `Formation_Cloture_Claude_2026_Guide.docx` / `.pdf` — Guide complet de la formation « Travaux de fin d'année avec Claude » (CGNC Maroc) : 3 séances, cas fil rouge Atlas Négoce, Partie 2 pièces en vrac, kit (6 agents, 10 skills, 50 prompts), 6 modèles de courriers, 5 exercices corrigés, 30 vidéos. 28 pages.
+- `Formation_Cloture_Claude_2026_Slides.pptx` / `.pdf` — Deck de 32 slides avec notes orateur.
+- `Checklist_Cloture_2026.xlsx` — Check-list (38 contrôles, statuts en menu déroulant), onglet 50 prompts, suivi des dossiers RAG.
+- `_sources/` — content.py (contenu partagé) + build_docx/pptx/xlsx.py (python-docx, python-pptx, openpyxl ; PDF via soffice).

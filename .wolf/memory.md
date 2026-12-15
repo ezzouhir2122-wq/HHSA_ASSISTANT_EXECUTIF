@@ -49,3 +49,12 @@
 
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
+
+## Session: 2026-12-15 09:57
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 10:02 | Created ../../../tmp/claude-0/s/273651229130/scratchpad/formation/content.py | — | ~11138 |
+| 10:04 | Created ../../../tmp/claude-0/s/273651229130/scratchpad/formation/build_docx.py | — | ~7586 |
+| 10:06 | Created ../../../tmp/claude-0/s/273651229130/scratchpad/formation/build_pptx.py | — | ~6695 |
+| 10:07 | Formation clôture CGNC avec Claude : guide Word/PDF, deck PPTX/PDF, check-list xlsx | live/formations/cloture-claude-2026/ | livré | ~60k |

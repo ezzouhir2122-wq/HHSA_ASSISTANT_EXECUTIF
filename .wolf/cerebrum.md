@@ -9,6 +9,8 @@
 <!-- How the user likes things done. Code style, tools, patterns, communication. -->
 
 ## Key Learnings
+- [2026-12-15] Livrables formation : générer docx/pptx/xlsx depuis un content.py partagé ; dans python-docx, fixer les largeurs via tblLayout fixed + gridCol (sinon LibreOffice met des colonnes égales) ; numéroter les listes à la main (List Number continue la numérotation d'une liste à l'autre).
+
 
 - **Project:** HHSA ASSISTANT EXECUTIF
 - **CSS Animation + Tailwind:** When using custom keyframe animations, define `@keyframes` in `globals.css` directly — NOT only in `tailwind.config.ts`. Tailwind purges keyframes if the corresponding `animate-*` class isn't found in source files. Use CSS class (e.g., `.stagger-card`) with `animation-fill-mode: both` to handle delay-period visibility.
