@@ -58,3 +58,4 @@
 | 10:04 | Created ../../../tmp/claude-0/s/273651229130/scratchpad/formation/build_docx.py | — | ~7586 |
 | 10:06 | Created ../../../tmp/claude-0/s/273651229130/scratchpad/formation/build_pptx.py | — | ~6695 |
 | 10:07 | Formation clôture CGNC avec Claude : guide Word/PDF, deck PPTX/PDF, check-list xlsx | live/formations/cloture-claude-2026/ | livré | ~60k |
+| 10:07 | Session end: 3 writes across 3 files (content.py, build_docx.py, build_pptx.py) | 5 reads | ~25419 tok |

@@ -2,16 +2,79 @@
   "version": 1,
   "created_at": "2026-06-05T10:21:39.829Z",
   "lifetime": {
-    "total_tokens_estimated": 0,
-    "total_reads": 0,
-    "total_writes": 0,
-    "total_sessions": 0,
+    "total_tokens_estimated": 25419,
+    "total_reads": 5,
+    "total_writes": 3,
+    "total_sessions": 1,
     "anatomy_hits": 0,
-    "anatomy_misses": 0,
-    "repeated_reads_blocked": 0,
+    "anatomy_misses": 5,
+    "repeated_reads_blocked": 1,
     "estimated_savings_vs_bare_cli": 0
   },
-  "sessions": [],
+  "sessions": [
+    {
+      "id": "session-2026-12-15-0957",
+      "started": "2026-12-15T09:57:38.118Z",
+      "ended": "2026-12-15T10:07:40.710Z",
+      "reads": [
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/mont0.png",
+          "tokens_estimated": 0,
+          "was_repeated": true,
+          "anatomy_had_description": false
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/mont1.png",
+          "tokens_estimated": 0,
+          "was_repeated": false,
+          "anatomy_had_description": false
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/slm0.png",
+          "tokens_estimated": 0,
+          "was_repeated": false,
+          "anatomy_had_description": false
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/slm1.png",
+          "tokens_estimated": 0,
+          "was_repeated": false,
+          "anatomy_had_description": false
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/slm2.png",
+          "tokens_estimated": 0,
+          "was_repeated": false,
+          "anatomy_had_description": false
+        }
+      ],
+      "writes": [
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/content.py",
+          "tokens_estimated": 11138,
+          "action": "create"
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/build_docx.py",
+          "tokens_estimated": 7586,
+          "action": "create"
+        },
+        {
+          "file": "/tmp/claude-0/s/273651229130/scratchpad/formation/build_pptx.py",
+          "tokens_estimated": 6695,
+          "action": "create"
+        }
+      ],
+      "totals": {
+        "input_tokens_estimated": 0,
+        "output_tokens_estimated": 25419,
+        "reads_count": 5,
+        "writes_count": 3,
+        "repeated_reads_blocked": 1,
+        "anatomy_lookups": 0
+      }
+    }
+  ],
   "daemon_usage": [],
   "waste_flags": [],
   "optimization_report": {
